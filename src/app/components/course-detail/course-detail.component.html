@@ -1,0 +1,19 @@
+<div class="page">
+  <mat-card *ngIf="course">
+    <mat-card-title>{{ course.title }}</mat-card-title>
+
+    <mat-card-content>
+      <p>{{ course.description }}</p>
+      <p><strong>Duration:</strong> {{ course.duration }}</p>
+      <p><strong>Category:</strong> {{ course.category }}</p>
+      <p><strong>Fee:</strong> {{ course.fee | currency:'INR' }}</p>
+      <p><strong>Start Date:</strong> {{ course.startDate | date }}</p>
+    </mat-card-content>
+
+    <mat-card-actions>
+      <button mat-button routerLink="/courses">
+        Back to Courses
+      </button>
+    </mat-card-actions>
+  </mat-card>
+</div>

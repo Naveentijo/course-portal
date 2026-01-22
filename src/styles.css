@@ -1,1 +1,24 @@
-/* You can add global styles to this file, and also import other style files */
+/* Global reset & typography */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Roboto, "Helvetica Neue", sans-serif;
+  background-color: #f5f7fb;
+  color: #333;
+}
+
+/* Page container */
+.page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+/* Headings */
+h1, h2 {
+  margin-bottom: 16px;
+  font-weight: 500;
+}

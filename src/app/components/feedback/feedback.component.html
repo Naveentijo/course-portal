@@ -1,0 +1,19 @@
+<div style="max-width:400px;margin:20px auto">
+  <h2>Feedback</h2>
+
+  <input matInput placeholder="Name"
+         [(ngModel)]="feedback.name" required>
+
+  <br><br>
+
+  <textarea matInput placeholder="Feedback"
+            [(ngModel)]="feedback.message" required>
+  </textarea>
+
+  <br><br>
+
+  <button mat-raised-button color="primary"
+          (click)="submit()">
+    Submit
+  </button>
+</div>
